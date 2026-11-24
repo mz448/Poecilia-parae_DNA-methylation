@@ -30,7 +30,7 @@ cp /local/storage/Projects/ppar_emseq/data/011_emseq_pparae_muscle/genome/karyot
 
 
 # Sumarize and normalize counts per chromosome
-SCRIPTSFOLDER="/local/storage/Projects/ppar_emseq/analysis/011_emseq_pparae_muscle/02_differentialMethylation/01_DMC/01_DNMTools/scripts/03_MethylatedLoci"
+SCRIPTSFOLDER="/local/storage/Projects/ppar_emseq/analysis/011_emseq_pparae_muscle/02_differentialMethylation/01_DMC/01_DNMTools/scripts/02_MethylatedLoci"
 for SAMPLE in ${OUTDIR}/postProb_meth.*.tsv; do
 BASENAME=$(basename "$SAMPLE" .tsv)
 echo "${BASENAME} Counting"

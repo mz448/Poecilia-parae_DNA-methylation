@@ -59,12 +59,13 @@ set -euo pipefail
 DIFF_THRESH="0"
 
 FEATURE_BED="/local/storage/Projects/ppar_emseq/analysis/011_emseq_pparae_muscle/02_differentialMethylation/03_VMR/data/features/allFeatures.feature.bed"
-VMR_BED="/local/storage/Projects/ppar_emseq/analysis/011_emseq_pparae_muscle/02_differentialMethylation/03_VMR/plots/0/clusters_WG.sampleheatmap.diffGE_0.bed"
+VMR_BED="/local/storage/Projects/ppar_emseq/analysis/011_emseq_pparae_muscle/02_differentialMethylation/03_VMR/plots/real/clusters_WG.sampleheatmap.diffGE_0.bed"
 
-OUT_DIR="../plots/${DIFF_THRESH}"
+# OUT_DIR="../plots/${DIFF_THRESH}"
+OUT_DIR="../plots/real"
 mkdir -p "${OUT_DIR}"
-OUT="${OUT_DIR}/VMRs_diff${DIFF_THRESH}.closest_mRNA.tsv"
-
+# OUT="${OUT_DIR}/VMRs_diff${DIFF_THRESH}.closest_mRNA.tsv"
+OUT="${OUT_DIR}/VMR_real.closest_mRNA.tsv"
 
 tmpdir=$(mktemp -d)
 trap 'rm -rf "$tmpdir"' EXIT

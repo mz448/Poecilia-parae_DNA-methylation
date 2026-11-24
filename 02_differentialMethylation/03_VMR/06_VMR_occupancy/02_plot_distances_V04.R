@@ -80,7 +80,7 @@ outdir<- "dist_VMR-to-gene"
 outFolder <-  paste0( "../plots/","dist_VMR-to-gene")
 
 # infile <- paste0("../plots/", DIFF_THRESH,"/VMR_diff", DIFF_THRESH, ".closest_mRNA.tsv")
-infile <- "/local/storage/Projects/ppar_emseq/analysis/011_emseq_pparae_muscle/02_differentialMethylation/03_VMR/plots/0/VMRs_diff0.closest_mRNA.tsv"
+infile <- "/local/storage/Projects/ppar_emseq/analysis/011_emseq_pparae_muscle/02_differentialMethylation/03_VMR/plots/real/VMR_real.closest_mRNA.tsv"
 # load dataframe
 dt <- fread(infile, sep = "\t", header = TRUE, na.strings = c("NA", "", "."))
 
@@ -115,6 +115,7 @@ print (p_hist)
 ggsave(hist_pdf, plot = p_hist, width = 8, height = 5)
 
 cat("Wrote: ", hist_pdf, "\n", sep = "")
+
 
 
 # ------------------------------------------------------------

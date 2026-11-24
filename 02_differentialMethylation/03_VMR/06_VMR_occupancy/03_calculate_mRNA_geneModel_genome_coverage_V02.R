@@ -106,7 +106,7 @@ args <- commandArgs(trailingOnly = TRUE)
 # FAI_FILE <- args[2]
 BED_FILE <- "./features/allFeatures.feature.bed"
 FAI_FILE <- "./features/WG.PparFemVer2024.fasta.fai"
-OUTDIR   <- ifelse(length(args) >= 3, args[3], "../plots/0/geneFeature_coverage_output")
+OUTDIR   <- ifelse(length(args) >= 3, args[3], "../plots/real/geneFeature_coverage_output")
 
 dir.create(OUTDIR, recursive = TRUE, showWarnings = FALSE)
 
