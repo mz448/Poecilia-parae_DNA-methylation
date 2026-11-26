@@ -113,7 +113,7 @@ VMR_CATEGORIES <- c(
 
 
 annotation_file <- "../plots/real/vmr_real.contrastSharing.biologicalCategories.perVMR.tsv"
-methylation_file <- "vmr_methylation/real_all/vmr.real_all.morph_and_sample_observed.tsv"
+methylation_file <- "permanovas/real/methylation/vmr.real.morph_and_sample_observed.tsv"
 outdir <- "../plots/real/methylomes"
 
 dir.create(outdir, showWarnings = FALSE, recursive = TRUE)
@@ -1444,3 +1444,4 @@ fwrite(
   quote = FALSE,
   na = "NA"
 )
+

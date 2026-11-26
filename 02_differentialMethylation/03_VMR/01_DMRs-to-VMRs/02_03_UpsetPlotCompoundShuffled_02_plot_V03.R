@@ -33,8 +33,13 @@ if (anyNA(nums) || nums[1] < 1L || nums[3] > 27L ||
 }
 ids <- sprintf("sM_%02d", nums)
 sex_ctrl <- paste0("f_vs_", ids)
-morph_ctrl <- c(paste0(ids[1], "_vs_", ids[2]),
-                paste0(ids[1], "_vs_", ids[3]),
+
+# morph_ctrl <- c(paste0(ids[1], "_vs_", ids[2]),
+#                 paste0(ids[1], "_vs_", ids[3]),
+#                 paste0(ids[2], "_vs_", ids[3]))
+
+morph_ctrl <- c(paste0(ids[1], "_vs_", ids[3]),
+                paste0(ids[1], "_vs_", ids[2]),
                 paste0(ids[2], "_vs_", ids[3]))
 contrast_cols <- c(sex_ctrl, morph_ctrl)
 

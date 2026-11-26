@@ -96,9 +96,9 @@ args <- commandArgs(trailingOnly = TRUE)
 
 # Defaults ---------------------------------------------------------------------
 
-input_file <- "vmr_real.contrastSharing.binary.tsv"
+input_file <- "VMRs/real/vmr_real.contrastSharing.binary.tsv"
 
-outdir <- "../plots/complexupset/"
+outdir <- "../plots/real/"
 output_pref <- file.path(outdir, "vmr_real.contrastSharing")
 
 if (length(args) >= 1) input_file <- args[1]

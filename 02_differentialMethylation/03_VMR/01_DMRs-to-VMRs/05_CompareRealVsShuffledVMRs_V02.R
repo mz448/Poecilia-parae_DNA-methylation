@@ -19,8 +19,8 @@
 #   plots/complexupset/vmr_real.contrastSharing.biologicalCategories.summary.tsv
 #
 # USAGE:
-#   Rscript 04_CompareRealVsShuffledVMRs_V02.R
-#   Rscript 04_CompareRealVsShuffledVMRs_V02.R shuffled_summary.tsv real_summary.tsv [output.tsv]
+#   Rscript 06_CompareRealVsShuffledVMRs_V02.R
+#   Rscript 06_CompareRealVsShuffledVMRs_V02.R shuffled_summary.tsv real_summary.tsv [output.tsv]
 #
 # OUTPUT:
 #   plots/pseudomorphs/real_vs_shuffledVMR_background.tsv (by default)
@@ -32,13 +32,13 @@ suppressPackageStartupMessages(library(data.table))
 # 1. Input and output paths ####
 args <- commandArgs(trailingOnly = TRUE)
 if (!(length(args) %in% c(0L, 2L, 3L))) {
-  stop("Usage: Rscript 04_CompareRealVsShuffledVMRs_V02.R [shuffled_summary.tsv real_summary.tsv [output.tsv]]")
+  stop("Usage: Rscript 06_CompareRealVsShuffledVMRs_V02.R [shuffled_summary.tsv real_summary.tsv [output.tsv]]")
 }
 
 shuffled_file <- if (length(args) >= 2L) args[1] else
   "../plots/pseudomorphs/shuffledVMR_background.globalSummary.tsv"
 real_file <- if (length(args) >= 2L) args[2] else
-  "../plots/complexupset/vmr_real.contrastSharing.biologicalCategories.summary.tsv"
+  "../plots/real/vmr_real.contrastSharing.biologicalCategories.summary.tsv"
 output_file <- if (length(args) == 3L) args[3] else
   "../plots/real_vs_shuffledVMR_background.tsv"
 

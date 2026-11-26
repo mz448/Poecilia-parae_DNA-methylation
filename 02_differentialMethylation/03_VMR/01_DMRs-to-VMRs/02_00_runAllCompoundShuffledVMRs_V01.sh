@@ -34,7 +34,7 @@ PLOT_ROOT="$(cd "$PLOT_ROOT" && pwd)"
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 COMPILE_SCRIPT="${SCRIPT_DIR}/02_01_compileCompoundShuffledVMRs_V02.sh"
 DATABASE_SCRIPT="${SCRIPT_DIR}/02_02_UpsetPlotCompoundShuffled_01_databases_V02.R"
-PLOT_SCRIPT="${SCRIPT_DIR}/02_03_UpsetPlotCompoundShuffled_02_plot_V02.R"
+PLOT_SCRIPT="${SCRIPT_DIR}/02_03_UpsetPlotCompoundShuffled_02_plot_V03.R"
 for script in "$COMPILE_SCRIPT" "$DATABASE_SCRIPT" "$PLOT_SCRIPT"; do
   [[ -f "$script" ]] || { echo "ERROR: script not found: $script" >&2; exit 1; }
 done

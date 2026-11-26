@@ -35,10 +35,10 @@ args <- commandArgs(trailingOnly = TRUE)
 # VMR_tsv <- args[1]
 # gene_tsv <- args[2]
 # PARTITION <- args[3]
-VMR_tsv <- "../plots/real/dist_VMR-to-gene/VMR_diff0.overlap_summary.byChromosome.tsv"
+VMR_tsv <- "../plots/0/dist_VMR-to-gene/VMR_diff0.overlap_summary.byChromosome.tsv"
 gene_tsv <- "../plots/real/geneFeature_coverage_output/mRNA_geneModel_coverage.summary.byChromosome.tsv"
-# PARTITION <- "WG"
-PARTITION <- "AUTO"
+PARTITION <- "WG"
+# PARTITION <- "AUTO"
 
 
 OUTDIR <- "VMR_gene_occupancy_chisq_output"
